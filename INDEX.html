@@ -1,0 +1,113 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature Converter By MARVEE</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <style>
+        *body{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            background-color:#111111;
+            background-size: cover;
+            background-position: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color:#fff
+        }
+        .card{
+            background: #111111;
+            padding:30px;
+            border-radius: 30px;
+            height:100vh;
+            width:auto;
+            
+        }
+        h1{
+            color:#fff;
+            text-align:center;
+            margin-bottom:20px;
+        }
+        .field{
+            display:flex;
+            flex-direction:column;
+            margin-bottom:15px;
+            border-color:red;
+        }
+        label{
+            color:#fff;
+            margin-bottom:5px;
+            font-size:18px;
+        }
+        input{
+            padding:10px;
+            font-size:16px;
+            border:none;
+            border-radius:5px;
+            animation: alternate;
+        }
+
+
+    </style>
+    <p>This is a temperature converter, and is a matter of life and death. Kindly use it carefully.
+        refresh the page to clear all fields. recheck your inputs before entering new values.   
+    </p>
+    <div class="card">
+      <div>
+        <h1>JavaScript Temperature converter</h1>
+      </div>
+
+      <div class="field">
+        <label for="celsius">Celsius</label>
+        <input
+          id="celsius"
+          placeholder="e.g 100"
+          type="number"
+        />
+      </div>
+      <div class="field">
+        <label for="fahrenheit">Fahrenheit</label>
+        <input
+          id="fahrenheit"
+          type="number"
+          placeholder="e.g 10"
+        />
+      </div>
+      <div class="field">
+        <label for="kelvin">Kelvin</label>
+        <input
+          id="kelvin"
+          type="number"
+          placeholder="e.g 10"
+        />
+      </div>
+    </div>
+    <input type="button" value="Convert" id="convertBtn" />
+    <p class="attr">
+      Image by
+      <a
+        href="https://pixabay.com/users/breaklessbiker-27735510/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=9195213"
+        >JAGADEESH S</a
+      >
+      from
+      <a
+        href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=9195213"
+        >Pixabay</a
+      >
+    </p>
+    <script src="./assets/script.js"></script>
+  </body>
+</html>
+</body>
+</html>

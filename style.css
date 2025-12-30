@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:"Roboto", sans-serif;
+    display:grid;
+    place-items: center;
+    gap:0.5rem;
+    padding:20px;
+    margin:10px;
+    height: 500px;
+    width: 500px;
+    background-image: url('C:/Users/HP/Downloads/wrapple.webp');
+    color:white;
+
+}
+.container{
+    display:grid;
+    place-items: column;
+    gap:0.3rem;
+
+}
+.active{
+    
+    gap:0.5rem;
+    display: column;
+    align-items: flex-start;
+    gap:0.2rem;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+
+}
+.social-media{
+    display: flex;
+    gap:0.5rem;
+    align-items: center;
+}
+.active .social-media{
+    font-size: 24px;
+    gap:1rem;
+}
+.google i {
+    color: #db4437;
+}
+
+.facebook i {
+    color: #1877f2;
+}
+
+.twitter i {
+    color: #1da1f2;
+}
+.icon{
+    width:40px;
+    height:40px;
+    display: flex;
+    gap:2rem;
+    align-items: center;
+    
+}
+.footer{
+    font-size: 0.8rem;
+    color: yellow;
+    margin-top: 1rem;
+}
+.active .login {
+    background-color: green;
+    color: white;
+    padding: 5px 10px;
+}
+
+
+ .social-media a {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30%;      
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+
+.facebook { background-color: #1877f2; }
+.youtube { background-color: #ff0000; }
+.linkedin { background-color: #0a66c2; }
+.instagram { background-color: #e1306c; }
+
+
+.social-icons i:hover {
+    transform: scale(1.15);
+    opacity: 0.85;
+}
+.icon:hover {
+    transform: scale(1.2);
+    transition: all 0.3s ease;
+}
